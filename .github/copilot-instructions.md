@@ -1,0 +1,1 @@
+Refer to /.agentic/INDEX.yaml for architectural standards. Prioritize suggestions that align with the defined '7-Layer Agentic Architecture' and the 'Production Ops' skill.

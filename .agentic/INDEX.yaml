@@ -1,0 +1,59 @@
+---
+system_id: architecture-master-router
+version: 2.0.0
+owner: "Application Architect"
+organization_standard: "7-Layer Agentic Architecture"
+
+# Core Context
+core_context:
+  - namespace: project-memory
+    description: "Ongoing state, history, and context of the project."
+    path: "/.agentic/skills/memory.md"
+  - namespace: architecture
+    description: "Tech stack and the 7-Layer Agentic Architecture."
+    path: "/.agentic/skills/architecture.md"
+  - namespace: standards
+    description: "Coding style, linting, and PR requirements."
+    path: "/.agentic/skills/standards.md"
+
+# Business Alignment
+requirements:
+  - project: "AI Research Analyst"
+    path: "/.agentic/requirements/deep-research-analyst.md"
+    priority: "CRITICAL"
+    
+# Global Discovery Map
+capabilities:
+  - namespace: workflows
+    description: "Stateful orchestration, DAGs, and multi-agent hierarchies."
+    skill_file: "/.agentic/skills/workflow-architect.md"
+    priority: 1
+
+  - namespace: governance
+    description: "Security, tool schemas, and Human-in-the-Loop protocols."
+    skill_file: "/.agentic/skills/tool-governance.md"
+    priority: 1
+
+  - namespace: ops
+    description: "Observability, cost control, and production NFRs."
+    skill_file: "/.agentic/skills/production-ops.md"
+    priority: 2
+
+# Cross-Tool Entry Points
+routing:
+  antigravity: 
+    config: "/.agent/agents.md"
+    mode: "proactive-indexing"
+  claude: 
+    config: "/.claude/CLAUDE.md"
+    mode: "strict-adherence"
+  copilot: 
+    config: "/.github/copilot-instructions.md"
+    mode: "contextual-suggestions"
+
+# Global Constraints (Always Active)
+constraints:
+  - "No destructive tool calls without explicit approval."
+  - "All data models must adhere to Star Schema standards."
+  - "Maintain externalized state for all workflows."
+---
